@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarav Vance — Creative Developer &amp; Product Architect</title>
+  <meta
+    name="description"
+    content="Portfolio of Aarav Vance, an independent creative developer and product designer crafting tactile digital products, design systems, and kinetic web experiences."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Architectural Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-meta">
+        <span class="mono-label">ATELIER // PORTFOLIO EDITION 2026</span>
+        <span class="mono-label" id="preloader-percent">000%</span>
+      </div>
+      <div class="preloader-bar-track">
+        <div class="preloader-bar-fill" id="preloader-bar"></div>
+      </div>
+      <div class="preloader-title">
+        <span>Aarav Vance</span>
+        <em>Digital Craft &amp; Systems</em>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Magnetic Cursor (Desktop pointer devices only) -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
+    <span class="cursor-label" id="cursor-label"></span>
+  </div>
+
+  <!-- Top Reading / Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Subtle Paper / Film Grain Overlay -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Sticky Architectural Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark magnetic" data-cursor="TOP" aria-label="Aarav Vance Home">
+        <svg class="brand-emblem" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="25" height="25" rx="6" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 20L14 7L20 20" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="14" cy="15.5" r="2" fill="var(--accent)" />
+        </svg>
+        <span class="brand-text">
+          <strong>A. VANCE</strong>
+          <small>STUDIO / DEV</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#work" class="nav-link" data-section="work"><span class="nav-num">01</span> Work</a>
+        <a href="#craft" class="nav-link" data-section="craft"><span class="nav-num">02</span> Craft</a>
+        <a href="#capabilities" class="nav-link" data-section="capabilities"><span class="nav-num">03</span> Systems</a>
+        <a href="#ledger" class="nav-link" data-section="ledger"><span class="nav-num">04</span> Ledger</a>
+        <a href="#contact" class="nav-link" data-section="contact"><span class="nav-num">05</span> Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="studio-clock" title="Studio Local Time">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span class="mono-label" id="studio-time">--:-- IST</span>
+        </div>
+
+        <button
+          type="button"
+          class="theme-toggle magnetic"
+          id="theme-toggle"
+          aria-label="Toggle Light and Dark Studio Theme"
+          data-cursor="THEME"
+        >
+          <span class="theme-icon-sun" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </span>
+          <span class="theme-icon-moon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </span>
+          <span class="theme-label" id="theme-label">Paper</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open Navigation Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mono-label">NAVIGATION INDEX</div>
+      <nav class="mobile-nav">
+        <a href="#work" class="mobile-link"><span>01</span> Selected Works</a>
+        <a href="#craft" class="mobile-link"><span>02</span> Design &amp; Engineering Process</a>
+        <a href="#capabilities" class="mobile-link"><span>03</span> Capabilities Matrix</a>
+        <a href="#ledger" class="mobile-link"><span>04</span> Experience &amp; Recognition</a>
+        <a href="#contact" class="mobile-link"><span>05</span> Start a Project</a>
+      </nav>
+      <div class="mobile-footer">
+        <span class="mono-label">AVAILABLE FOR Q1/Q2 COMMISSIONS</span>
+        <a href="mailto:hello@aaravvance.studio" class="mobile-email">hello@aaravvance.studio</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="hero">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-container">
+        <div class="hero-topbar reveal-up" style="--delay: 0.05s">
+          <div class="availability-pill">
+            <span class="status-beacon" aria-hidden="true"></span>
+            <span>Open for Select Commissions &amp; Advisory — 2026/27</span>
+          </div>
+          <div class="hero-coords mono-label">
+            <span>28.6139° N, 77.2090° E</span>
+            <span class="divider-dot">/</span>
+            <span>REMOTE WORLDWIDE</span>
+          </div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-main">
+            <p class="hero-eyebrow mono-label reveal-up" style="--delay: 0.12s">
+              CREATIVE FRONTEND ARCHITECT &amp; PRODUCT DESIGNER
+            </p>
+
+            <h1 class="hero-headline">
+              <span class="line-mask"><span class="line-inner reveal-line" style="--delay: 0.18s">Designing digital</span></span>
+              <span class="line-mask"><span class="line-inner reveal-line" style="--delay: 0.28s">systems with <em class="serif-italic">tactile</em></span></span>
+              <span class="line-mask"><span class="line-inner reveal-line" style="--delay: 0.38s">precision &amp; soul.</span></span>
+            </h1>
+
+            <p class="hero-subcopy reveal-up" style="--delay: 0.48s">
+              I bridge architectural product design with high-craft frontend engineering—turning complex
+              workflows, SaaS flagships, and brand narratives into fluid, 60fps interactive experiences.
+            </p>
+
+            <div class="hero-cta-row reveal-up" style="--delay: 0.56s">
+              <a href="#work" class="btn-primary magnetic" data-cursor="EXPLORE">
+                <span>Explore Selected Works</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn-secondary magnetic" data-cursor="TALK">
+                <span>Book Discovery Call</span>
+              </a>
+            </div>
+
+            <div class="hero-metrics reveal-up" style="--delay: 0.64s">
+              <div class="metric-cell">
+                <strong class="metric-num" data-count="7" data-suffix="+">0</strong>
+                <span>Years in Craft</span>
+              </div>
+              <div class="metric-cell">
+                <strong class="metric-num" data-count="42" data-suffix="">0</strong>
+                <span>Shipped Products</span>
+              </div>
+              <div class="metric-cell">
+                <strong class="metric-num" data-count="11" data-suffix="x">0</strong>
+                <span>Design Recognitions</span>
+              </div>
+              <div class="metric-cell">
+                <strong class="metric-num" data-count="99" data-suffix="%">0</strong>
+                <span>Core Web Vitals</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 3D Blueprint / Studio Specimen Card -->
+          <aside class="hero-specimen reveal-up" style="--delay: 0.42s">
+            <div class="specimen-card" id="specimen-card" data-cursor="INSPECT">
+              <div class="specimen-header">
+                <span class="mono-label">SPECIMEN // 001</span>
+                <button type="button" class="wireframe-btn" id="wireframe-toggle" title="Toggle Blueprint Wireframe Mode">
+                  <span class="mono-label">WIREFRAME</span>
+                  <span class="toggle-chip">OFF</span>
+                </button>
+              </div>
+
+              <div class="specimen-visual">
+                <!-- Bespoke Generative Architectural Portrait SVG -->
+                <svg class="specimen-svg" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Interactive Studio Geometry">
+                  <defs>
+                    <linearGradient id="specGrad" x1="0" y1="0" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.28" />
+                      <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0.18" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="18" y="18" width="324" height="324" rx="20" fill="url(#specGrad)" stroke="var(--border-strong)" stroke-dasharray="4 4" />
+                  <!-- Orbiting Architectural Rings -->
+                  <circle class="orbit-slow" cx="180" cy="180" r="118" stroke="var(--border-strong)" stroke-width="1" />
+                  <circle class="orbit-reverse" cx="180" cy="180" r="88" stroke="var(--accent)" stroke-width="1.2" stroke-dasharray="6 6" />
+                  <circle cx="180" cy="180" r="54" stroke="var(--text-primary)" stroke-width="1.25" opacity="0.7" />
+                  <!-- Isometric Cube / Prism Core -->
+                  <g class="prism-float">
+                    <polygon points="180,104 242,140 242,212 180,248 118,212 118,140" fill="var(--surface)" stroke="var(--text-primary)" stroke-width="1.6" />
+                    <polyline points="118,140 180,176 242,140" stroke="var(--text-primary)" stroke-width="1.4" />
+                    <line x1="180" y1="176" x2="180" y2="248" stroke="var(--text-primary)" stroke-width="1.4" />
+                    <circle cx="180" cy="176" r="6" fill="var(--accent)" />
+                  </g>
+                  <!-- Coordinate Crosshairs -->
+                  <line x1="180" y1="30" x2="180" y2="54" stroke="var(--accent)" stroke-width="1.5" />
+                  <line x1="180" y1="306" x2="180" y2="330" stroke="var(--accent)" stroke-width="1.5" />
+                  <line x1="30" y1="180" x2="54" y2="180" stroke="var(--accent)" stroke-width="1.5" />
+                  <line x1="306" y1="180" x2="330" y2="180" stroke="var(--accent)" stroke-width="1.5" />
+                  <!-- Live Nodes -->
+                  <circle cx="298" cy="180" r="4.5" fill="var(--accent)" />
+                  <circle cx="92" cy="180" r="3.5" fill="var(--accent-2)" />
+                </svg>
+
+                <div class="specimen-overlay-grid" aria-hidden="true"></div>
+              </div>
+
+              <div class="specimen-footer">
+                <div class="specimen-row">
+                  <span class="mono-label">FOCUS</span>
+                  <strong>Design Systems &amp; Interactive WebGL</strong>
+                </div>
+                <div class="specimen-row">
+                  <span class="mono-label">STACK</span>
+                  <strong>TypeScript · React · GSAP · Three.js · CSS</strong>
+                </div>
+                <div class="specimen-row">
+                  <span class="mono-label">CURRENTLY</span>
+                  <strong>Principal Partner @ Vance Atelier</strong>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Kinetic Marquee Band -->
+      <div class="marquee-band" aria-label="Core Disciplines">
+        <div class="marquee-track" id="marquee-track">
+          <div class="marquee-group">
+            <span>PRODUCT ARCHITECTURE</span><span class="sep">✦</span>
+            <span>DESIGN SYSTEMS</span><span class="sep">✦</span>
+            <span>INTERACTIVE WEBGL</span><span class="sep">✦</span>
+            <span>MOTION CHOREOGRAPHY</span><span class="sep">✦</span>
+            <span>HIGH-CRAFT FRONTEND</span><span class="sep">✦</span>
+            <span>BRAND STORYTELLING</span><span class="sep">✦</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>PRODUCT ARCHITECTURE</span><span class="sep">✦</span>
+            <span>DESIGN SYSTEMS</span><span class="sep">✦</span>
+            <span>INTERACTIVE WEBGL</span><span class="sep">✦</span>
+            <span>MOTION CHOREOGRAPHY</span><span class="sep">✦</span>
+            <span>HIGH-CRAFT FRONTEND</span><span class="sep">✦</span>
+            <span>BRAND STORYTELLING</span><span class="sep">✦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SELECTED WORKS SECTION ==================== -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker mono-label">01 / SELECTED ARCHIVE (2024 — 2026)</span>
+            <h2 class="section-title">Work engineered for <em class="serif-italic">clarity &amp; impact</em></h2>
+          </div>
+          <p class="section-intro">
+            Each engagement pairs systems-level product thinking with bespoke motion and resilient
+            frontend architecture. Select any project to inspect the full case study.
+          </p>
+        </div>
+
+        <!-- Filter Bar with Sliding Indicator -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            All Works <span class="count-badge" id="count-all">6</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">
+            Design Systems
+          </button>
+          <button type="button" class="filter-btn" data-filter="product" role="tab" aria-selected="false">
+            Web Platforms
+          </button>
+          <button type="button" class="filter-btn" data-filter="interactive" role="tab" aria-selected="false">
+            3D &amp; Motion
+          </button>
+          <button type="button" class="filter-btn" data-filter="brand" role="tab" aria-selected="false">
+            Brand Flagships
+          </button>
+        </div>
+
+        <!-- Projects Grid (Rendered dynamically from js/data.js) -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE PROCESS / CRAFT ==================== -->
+    <section class="section craft-section" id="craft">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker mono-label">02 / METHODOLOGY</span>
+            <h2 class="section-title">From ambiguity to <em class="serif-italic">shipped craft</em></h2>
+          </div>
+          <p class="section-intro">
+            Great interfaces feel inevitable. Here is the four-stage architecture I use to take
+            ambitious concepts from first principles to production telemetry.
+          </p>
+        </div>
+
+        <div class="craft-layout reveal-up">
+          <div class="craft-steps" id="craft-steps" role="tablist" aria-label="Process phases">
+            <!-- Populated by JS -->
+          </div>
+          <div class="craft-stage" id="craft-stage" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CAPABILITIES & SKILL CONSTELLATION ==================== -->
+    <section class="section capabilities-section" id="capabilities">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker mono-label">03 / TECHNICAL TELEMETRY</span>
+            <h2 class="section-title">Disciplines &amp; <em class="serif-italic">stack mastery</em></h2>
+          </div>
+          <p class="section-intro">
+            Select a discipline cluster to inspect core tools, production standards, and architectural
+            deliverables across the stack.
+          </p>
+        </div>
+
+        <div class="capabilities-grid reveal-up">
+          <div class="discipline-list" id="discipline-list">
+            <!-- Populated by JS -->
+          </div>
+          <div class="discipline-inspector" id="discipline-inspector">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE LEDGER & TESTIMONIALS ==================== -->
+    <section class="section ledger-section" id="ledger">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker mono-label">04 / CAREER LEDGER &amp; VOICES</span>
+            <h2 class="section-title">Places built &amp; <em class="serif-italic">trust earned</em></h2>
+          </div>
+          <p class="section-intro">
+            Seven years partnering with seed-stage founders, design-led startups, and global product
+            organizations across North America, Europe, and APAC.
+          </p>
+        </div>
+
+        <div class="ledger-layout">
+          <div class="experience-table reveal-up" id="experience-table">
+            <!-- Populated by JS -->
+          </div>
+
+          <aside class="endorsements-panel reveal-up">
+            <div class="endorsement-header">
+              <span class="mono-label">CLIENT ENDORSEMENTS</span>
+              <div class="endorsement-controls">
+                <button type="button" class="icon-btn" id="prev-quote" aria-label="Previous testimonial">←</button>
+                <span class="mono-label" id="quote-counter">01 / 03</span>
+                <button type="button" class="icon-btn" id="next-quote" aria-label="Next testimonial">→</button>
+              </div>
+            </div>
+            <blockquote class="endorsement-quote" id="endorsement-quote">
+              <!-- Populated by JS -->
+            </blockquote>
+          </aside>
+        </div>
+
+        <!-- Recognition Strip -->
+        <div class="awards-strip reveal-up" id="awards-strip">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE CONTACT STUDIO ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal-up">
+          <div class="contact-left">
+            <span class="section-kicker mono-label">05 / INITIATE A COMMISSION</span>
+            <h2 class="contact-headline">
+              Have something <em class="serif-italic">extraordinary</em> to build?
+            </h2>
+            <p class="contact-copy">
+              Whether you need a flagship product launch, an end-to-end design system, or principal
+              frontend engineering for your team—configure your brief and let’s talk.
+            </p>
+
+            <div class="direct-channels">
+              <button type="button" class="copy-email-btn magnetic" id="copy-email-btn" data-cursor="COPY">
+                <span class="mono-label">DIRECT MAIL</span>
+                <strong>hello@aaravvance.studio</strong>
+                <span class="copy-badge" id="copy-badge">Copy</span>
+              </button>
+
+              <div class="social-row">
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="social-pill magnetic" data-cursor="CODE">GitHub ↗</a>
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="social-pill magnetic" data-cursor="CONNECT">LinkedIn ↗</a>
+                <a href="https://x.com" target="_blank" rel="noreferrer" class="social-pill magnetic" data-cursor="FEED">X / Twitter ↗</a>
+                <a href="https://dribbble.com" target="_blank" rel="noreferrer" class="social-pill magnetic" data-cursor="SHOTS">Dribbble ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Project Brief Builder -->
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <span class="mono-label">SELECT SCOPE (MULTI)</span>
+              <div class="chip-group" id="scope-chips">
+                <button type="button" class="choice-chip active" data-value="Flagship Website">Flagship Website</button>
+                <button type="button" class="choice-chip" data-value="Web Application">Web Application</button>
+                <button type="button" class="choice-chip" data-value="Design System">Design System</button>
+                <button type="button" class="choice-chip" data-value="3D / Motion Craft">3D / Motion Craft</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="mono-label">ESTIMATED INVESTMENT</span>
+              <div class="chip-group" id="budget-chips">
+                <button type="button" class="choice-chip" data-value="$5k – $12k">$5k – $12k</button>
+                <button type="button" class="choice-chip active" data-value="$12k – $25k">$12k – $25k</button>
+                <button type="button" class="choice-chip" data-value="$25k+">$25k+</button>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <label class="field">
+                <span class="mono-label">YOUR NAME *</span>
+                <input type="text" name="name" id="input-name" placeholder="Maya Lin" required />
+              </label>
+              <label class="field">
+                <span class="mono-label">EMAIL ADDRESS *</span>
+                <input type="email" name="email" id="input-email" placeholder="maya@company.com" required />
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="mono-label">PROJECT BRIEF *</span>
+              <textarea
+                name="message"
+                id="input-message"
+                rows="4"
+                placeholder="Tell me about the product, timeline, and what success looks like..."
+                required
+              ></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary magnetic" data-cursor="SEND">
+                <span>Transmit Inquiry</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+              </button>
+              <span class="form-feedback mono-label" id="form-feedback" role="status"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== ARCHITECTURAL FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Aarav Vance</strong>
+        <span class="mono-label">DESIGNED &amp; HAND-ENGINEERED · © <span id="footer-year">2026</span></span>
+      </div>
+      <div class="footer-meta mono-label">
+        <span>BUILT WITH VANILLA ARCHITECTURE · ZERO BLOAT</span>
+        <a href="#top" class="back-top magnetic" data-cursor="TOP">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CASE STUDY MODAL DRAWER ==================== -->
+  <div class="modal-backdrop" id="case-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel" id="modal-panel">
+      <div class="modal-topbar">
+        <div class="modal-meta-left">
+          <span class="mono-label" id="modal-id">CASE // 01</span>
+          <span class="mono-label" id="modal-year">2026</span>
+        </div>
+        <div class="modal-controls">
+          <button type="button" class="icon-btn" id="modal-prev" aria-label="Previous project">← Prev</button>
+          <button type="button" class="icon-btn" id="modal-next" aria-label="Next project">Next →</button>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Close case study">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
